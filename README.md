@@ -1,6 +1,8 @@
 # KotlinFFetch
 
-[![48% Vibe_Coded](https://img.shields.io/badge/48%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/trieloff/vibe-coded-badge-action)
+[![96% Vibe_Coded](https://img.shields.io/badge/96%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/ai-ecoverse/vibe-coded-badge-action)
+
+![A happy dog runs back with a coffee pot in its mouth](https://raw.githubusercontent.com/trieloff/koffetch/main/docs/hero.webp)
 
 [![codecov](https://img.shields.io/codecov/c/github/trieloff/koffetch?token=SROMISB0K5&style=for-the-badge&logo=codecov&logoColor=white)](https://codecov.io/gh/trieloff/koffetch)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/trieloff/koffetch/test.yaml?style=for-the-badge&logo=github)](https://github.com/trieloff/koffetch/actions)
