@@ -1,5 +1,7 @@
 # KotlinFFetch
 
+![A happy dog runs back with a coffee pot in its mouth](https://raw.githubusercontent.com/trieloff/koffetch/main/docs/hero.webp)
+
 [![48% Vibe_Coded](https://img.shields.io/badge/48%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/trieloff/vibe-coded-badge-action)
 
 [![codecov](https://img.shields.io/codecov/c/github/trieloff/koffetch?token=SROMISB0K5&style=for-the-badge&logo=codecov&logoColor=white)](https://codecov.io/gh/trieloff/koffetch)
